@@ -1,0 +1,5 @@
+cluster,jumlah,harga_median,rating_rata2,durasi_rata2,label
+0,229,10000.0,4.48,75.46,C0: Murah | Rating Tinggi | Durasi Singkat
+1,126,0.0,4.54,59.29,C1: Gratis | Rating Tinggi | Durasi Singkat
+2,27,25000.0,4.43,184.44,C2: Menengah | Rating Standar | Durasi Lama
+3,55,10000.0,4.06,70.09,C3: Murah | Rating Standar | Durasi Singkat
